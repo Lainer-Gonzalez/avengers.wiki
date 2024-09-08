@@ -2,6 +2,5 @@
 
 1. [Informacion](Contact)
 
-## Body
 
 ### Footer
